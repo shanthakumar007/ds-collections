@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | DS Collection</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.5);
+backdrop-filter:blur(10px);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#facc15;
+}
+
+.nav-links a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+transition:.4s;
+}
+
+.nav-links a:hover{
+color:#facc15;
+}
+
+/* Hero */
+
+.hero{
+height:70vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.8)),
+url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3');
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:5rem;
+font-weig
+animation:fadeUp 1.5s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Contact Section */
+
+.contact{
+padding:100px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.1);
+padding:30px;
+border-radius:25px;
+backdrop-filter:blur(15px);
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(250,204,21,.4);
+}
+
+.card h3{
+font-size:1.8rem;
+margin-bottom:15px;
+color:#facc15;
+}
+
+.card p,
+.card a{
+color:#ddd;
+text-decoration:none;
+line-height:1.8;
+}
+
+/* Buttons */
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 30px;
+background:#facc15;
+color:black;
+font-weight:bold;
+border-radius:999px;
+text-decoration:none;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:30px;
+background:#000;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.navbar{
+flex-direction:column;
+gap:10px;
+padding:15px;
+}
+
+.nav-links{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+
+<div class="logo">DS Collection</div>
+
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="slide2.html">About</a>
+<a href="slide3.html">Trousers</a>
+<a href="slide4.html">T-Shirts</a>
+<a href="slide5.html">Contact</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+<h1>CONTACT US</h1>
+<p class="text-yellow-400 text-xl mt-4">
+We're Always Ready To Help You
+</p>
+</div>
+
+</section>
+
+<section class="contact">
+
+<div class="contact-grid">
+
+<div class="card">
+<h3>📍 Address</h3>
+<p>
+DS Collection<br>
+Big Bazaar Street,<br>
+Trichy, Tamil Nadu
+</p>
+</div>
+
+<div class="card">
+<h3>📞 Phone</h3>
+<p>+91 8778742059</p>
+<a href="tel:8778742059" class="btn">
+Call Now
+</a>
+</div>
+
+<div class="card">
+<h3>💬 WhatsApp</h3>
+<p>Chat with us directly</p>
+<a href="https://wa.me/8778742059" class="btn">
+WhatsApp
+</a>
+</div>
+
+<div class="card">
+<h3>📧 Email</h3>
+<p>dscollection@gmail.com</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2025 DS Collection | Big Bazaar Street, Trichy
+</footer>
+
+</body>
+</html>

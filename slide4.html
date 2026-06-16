@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DS Collection - T-Shirt Collection</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+font-family:Arial,sans-serif;
+overflow-x:hidden;
+color:white;
+}
+
+/* Navbar */
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.5);
+backdrop-filter:blur(10px);
+z-index:999;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#facc15;
+}
+
+.nav-links a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+transition:.4s;
+}
+
+.nav-links a:hover{
+color:#facc15;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.8)),
+url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:6rem;
+font-weight:bold;
+
+animation:fadeUp 1.5s ease;
+}
+
+.hero p{
+font-size:1.4rem;
+color:#facc15;
+margin-top:20px;
+animation:fadeUp 2s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(60px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Products */
+
+.products{
+padding:100px 50px;
+}
+
+.products h2{
+text-align:center;
+font-size:3rem;
+margin-bottom:60px;
+color:#facc15;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.1);
+backdrop-filter:blur(20px);
+border-radius:25px;
+overflow:hidden;
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-15px);
+box-shadow:0 0 30px rgba(250,204,21,.4);
+}
+
+.card img{
+width:100%;
+height:350px;
+object-fit:cover;
+transition:.6s;
+}
+
+.card:hover img{
+transform:scale(1.1);
+}
+
+.card-content{
+padding:25px;
+}
+
+.card-content h3{
+font-size:1.8rem;
+margin-bottom:10px;
+}
+
+.card-content p{
+color:#d1d1d1;
+line-height:1.7;
+}
+
+/* Button */
+
+.btn{
+display:inline-block;
+margin-top:40px;
+padding:14px 30px;
+background:#facc15;
+color:black;
+font-weight:bold;
+border-radius:999px;
+text-decoration:none;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+/* Footer */
+
+footer{
+padding:30px;
+text-align:center;
+background:#000;
+margin-top:80px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.navbar{
+flex-direction:column;
+gap:10px;
+padding:15px;
+}
+
+.nav-links{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+DS Collection
+</div>
+
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="slide2.html">About</a>
+<a href="slide3.html">Trousers</a>
+<a href="slide4.html">T-Shirts</a>
+<a href="slide5.html">Contact</a>
+
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div>
+
+<h1>T-SHIRT COLLECTION</h1>
+
+<p>
+Premium Fashion Collection • Big Bazaar Street • Trichy
+</p>
+
+</div>
+
+</section>
+
+<section class="products">
+
+<h2>Premium T-Shirts Collection</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="thilagas">
+<div class="card-content">
+<h3>Thilagas T-Shirts</h3>
+<p>Premium trendy collection with stylish modern designs.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="down">
+<div class="card-content">
+<h3>Down Shoulder T-Shirts</h3>
+<p>Oversized streetwear collection loved by youngsters.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="full.jpg">
+<div class="card-content">
+<h3>Full Sleeve T-Shirts</h3>
+<p>Comfortable premium wear suitable for every season.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="sleeve">
+<div class="card-content">
+<h3>Sleeveless T-Shirts</h3>
+<p>Perfect gym and summer wear collection.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="kids.jpg">
+<div class="card-content">
+<h3>Kids Wear</h3>
+<p>Fashionable and comfortable collections for kids.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="naruto">
+<div class="card-content">
+<h3>Naruto  T-Shirts</h3>
+<p>Latest fashion trends updated regularly at DS Collection.</p>
+</div>
+</div>
+
+</div>
+
+<div style="text-align:center">
+
+<a href="slide5.html" class="btn">
+Explore Next Collection →
+</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2025 DS Collection | Big Bazaar Street, Trichy
+</footer>
+
+</body>
+</html>

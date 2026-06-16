@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DS Collection - Pants Collection</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+background:#111827;
+font-family:Arial,sans-serif;
+overflow-x:hidden;
+color:white;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.8)),
+url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:6rem;
+font-weight:bold;
+animation:fadeUp 1.5s ease;
+
+}
+
+.hero p{
+font-size:1.5rem;
+margin-top:20px;
+color:#facc15;
+animation:fadeUp 2s ease;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(60px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+background:rgba(0,0,0,.4);
+backdrop-filter:blur(10px);
+z-index:999;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.products{
+padding:100px 50px;
+}
+
+.products h2{
+text-align:center;
+font-size:3rem;
+margin-bottom:60px;
+color:#facc15;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.1);
+backdrop-filter:blur(15px);
+border-radius:25px;
+overflow:hidden;
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-15px);
+box-shadow:0 0 30px rgba(250,204,21,.4);
+}
+
+.card img{
+width:100%;
+height:350px;
+object-fit:cover;
+transition:.6s;
+}
+
+.card:hover img{
+transform:scale(1.1);
+}
+
+.card-content{
+padding:25px;
+}
+
+.card-content h3{
+font-size:1.8rem;
+margin-bottom:10px;
+}
+
+.card-content p{
+color:#cfcfcf;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#facc15;
+color:black;
+text-decoration:none;
+border-radius:999px;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#000;
+margin-top:100px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<h2 style="color:#facc15;">DS Collection</h2>
+
+<div>
+<a href="index.html">Home</a>
+<a href="slide2.html">About</a>
+<a href="slide3.html">Trousers</a>
+<a href="slide4.html">T-Shirts</a>
+<a href="slide5.html">Contact</a>
+</div>
+</div>
+
+<section class="hero">
+
+<div>
+
+<h1>PANTS COLLECTION</h1>
+
+<p>
+Premium Fashion Collection - Big Bazaar Street, Trichy
+</p>
+
+</div>
+
+</section>
+
+<section class="products">
+
+<h2>Our Premium Pants Collection</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="lycra">
+<div class="card-content">
+<h3>Lycra Pants</h3>
+<p>Premium comfort fit with modern style.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="jogger.jpg">
+<div class="card-content">
+<h3>Jogger Pants</h3>
+<p>Perfect casual and daily wear collection.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="six.jpg">
+<div class="card-content">
+<h3>Six Pocket Pants</h3>
+<p>Utility inspired premium cargo collection.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="net">
+<div class="card-content">
+<h3>Netted Cloth Pants</h3>
+<p>Lightweight breathable fabric.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="3 lline">
+<div class="card-content">
+<h3>3 Line Pants</h3>
+<p>Sports inspired modern streetwear.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="baggy.jpg">
+<div class="card-content">
+<h3>Baggy Pants</h3>
+<p>Oversized trend with premium comfort.</p>
+</div>
+</div>
+
+</div>
+
+<div style="text-align:center;margin-top:60px;">
+<a href="slide4.html" class="btn">
+Explore T-Shirts →
+</a>
+</div>
+
+</section>
+
+<footer>
+© 2025 DS Collection | Big Bazaar Street, Trichy
+</footer>
+
+</body>
+</html>
